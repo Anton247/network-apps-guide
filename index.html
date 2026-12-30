@@ -505,7 +505,7 @@
   <div class="shell">
     <aside class="sidebar">
       <h1>Настройка сетевых приложений</h1>
-      <p>Karing и FreeTurn. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
+      <p>Karing, AmneziaVPN и FreeTurn. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
       <nav class="nav" aria-label="Навигация">
         <a href="#battery">Автозапуск и энергосбережение</a>
         <a href="#apps">Установка приложений</a>
@@ -513,6 +513,7 @@
         <a href="#karing-first-launch" class="subnav">Первый запуск</a>
         <a href="#karing-important-settings" class="subnav">Настройка Karing</a>
         <a href="#karing-add-profile" class="subnav">Добавление профиля</a>
+        <a href="#amnezia">AmneziaVPN</a>
         <a href="#freeturn">FreeTurn</a>
       </nav>
       <div class="progress-card" aria-live="polite">
@@ -535,12 +536,12 @@
       <section id="battery">
         <h2 class="important-heading">Автозапуск и энергосбережение. ВАЖНО!</h2>
         <div class="notice">
-          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для обоих приложений из этой инструкции — Karing и FreeTurn.
+          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для всех приложений из этой инструкции — Karing, AmneziaVPN и FreeTurn.
         </div>
         <h3>Xiaomi / MIUI</h3>
         <ol class="steps">
           <li>
-            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (Karing или FreeTurn).</p>
+            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (Karing, AmneziaVPN или FreeTurn).</p>
           </li>
           <li>
             <p>Откройте пункт “Автозапуск” и включите его для приложения.</p>
@@ -555,7 +556,7 @@
             <p>Откройте “Настройки” → “Батарея” → “Оптимизация работы батареи”.</p>
           </li>
           <li>
-            <p>Найдите нужное приложение (Karing или FreeTurn) в списке и выберите “Запретить”.</p>
+            <p>Найдите нужное приложение (Karing, AmneziaVPN или FreeTurn) в списке и выберите “Запретить”.</p>
           </li>
           <li>
             <div>
@@ -610,8 +611,51 @@
 
           <article class="card">
             <div class="card-header">
+              <h3>AmneziaVPN</h3>
+              <span class="badge">Резервный</span>
+            </div>
+            <div class="card-body">
+              <ul class="download-list">
+                <li>
+                  <strong>Android (Google Play)</strong>
+                  <a href="https://play.google.com/store/apps/details?id=org.amnezia.vpn">Google Play</a>
+                  <div class="codebox">
+                    <code>https://play.google.com/store/apps/details?id=org.amnezia.vpn</code>
+                    <button class="copy-btn" data-copy="https://play.google.com/store/apps/details?id=org.amnezia.vpn">Копировать</button>
+                  </div>
+                </li>
+                <li>
+                  <strong>Android (APK, Android 11+, arm64-v8a)</strong>
+                  <a href="https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk">Скачать APK (5.1.1.10)</a>
+                  <div class="codebox">
+                    <code>https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk</code>
+                    <button class="copy-btn" data-copy="https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.10/AmneziaVPN_5.1.1.10_android11%2B_arm64-v8a.apk">Копировать</button>
+                  </div>
+                </li>
+                <li>
+                  <strong>iOS</strong>
+                  <a href="https://apps.apple.com/us/app/amneziavpn/id1600529900">App Store</a>
+                  <div class="codebox">
+                    <code>https://apps.apple.com/us/app/amneziavpn/id1600529900</code>
+                    <button class="copy-btn" data-copy="https://apps.apple.com/us/app/amneziavpn/id1600529900">Копировать</button>
+                  </div>
+                </li>
+                <li>
+                  <strong>ПК (Windows / macOS / Linux) и Android 9–10</strong>
+                  <a href="https://github.com/amnezia-vpn/amnezia-client/releases">GitHub Releases</a>
+                  <div class="codebox">
+                    <code>https://github.com/amnezia-vpn/amnezia-client/releases</code>
+                    <button class="copy-btn" data-copy="https://github.com/amnezia-vpn/amnezia-client/releases">Копировать</button>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
               <h3>FreeTurn</h3>
-              <span class="badge">Резервный (Android)</span>
+              <span class="badge">Через TURN (Android)</span>
             </div>
             <div class="card-body">
               <ul class="download-list">
@@ -785,6 +829,41 @@
                 <div class="image-placeholder">Здесь будет скриншот: <code>assets/karing-connected.png</code></div>
                 <figcaption>Активное подключение в Karing.</figcaption>
               </figure>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="amnezia">
+        <h2>AmneziaVPN</h2>
+        <ol class="steps">
+          <li>
+            <div>
+              <p>Скопируйте ключ подключения AmneziaVPN ниже:</p>
+              <div class="codebox">
+                <code>vpn://AAAA_3icdY1LC4JAFEb_isy6WkQltStsUS6UiGgnk151zHk0D8XE_96MEq1aXbjn8J0eMUwB7Ty0pwzeBHuxBEoMRTMPZaBSSYQmnP0xUs5yUiQNSDVJS_vEgiQTsI8eKZANSSHRnRhDeJqZi9_MVxGSa57y2mlNDUo5aCy1e4Zp2dmbjSPSoMGljC6TDGs8llz4CZ3jxXazesXHcFHV4eVK_MfpQIM28O9Rvi6b2yOSQdC25ypCw_ABBUpYBA==</code>
+                <button class="copy-btn" data-copy="vpn://AAAA_3icdY1LC4JAFEb_isy6WkQltStsUS6UiGgnk151zHk0D8XE_96MEq1aXbjn8J0eMUwB7Ty0pwzeBHuxBEoMRTMPZaBSSYQmnP0xUs5yUiQNSDVJS_vEgiQTsI8eKZANSSHRnRhDeJqZi9_MVxGSa57y2mlNDUo5aCy1e4Zp2dmbjSPSoMGljC6TDGs8llz4CZ3jxXazesXHcFHV4eVK_MfpQIM28O9Rvi6b2yOSQdC25ypCw_ABBUpYBA==">Копировать</button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p>Откройте AmneziaVPN, нажмите «Приступим» (или значок <strong>+</strong> внизу, если сервер уже добавлен) и выберите «У меня есть данные для подключения».</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p>Вставьте скопированный ключ в текстовое поле и нажмите «Продолжить», затем подтвердите добавление («Подключиться»).</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p>Для корректной работы российских приложений откройте «Настройки» → «Соединение» → «Раздельное туннелирование приложений», выберите режим исключения («Все, кроме выбранных») и отметьте российские приложения (банки, Госуслуги и т. д.).</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p>Вернитесь на главный экран и нажмите кнопку «Подключиться».</p>
             </div>
           </li>
         </ol>
