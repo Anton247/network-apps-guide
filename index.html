@@ -505,7 +505,7 @@
   <div class="shell">
     <aside class="sidebar">
       <h1>Настройка сетевых приложений</h1>
-      <p>Karing, AmneziaVPN и FreeTurn. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
+      <p>Karing, AmneziaVPN, FreeTurn и FPTN. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
       <nav class="nav" aria-label="Навигация">
         <a href="#battery">Автозапуск и энергосбережение</a>
         <a href="#apps">Установка приложений</a>
@@ -515,6 +515,7 @@
         <a href="#karing-add-profile" class="subnav">Добавление профиля</a>
         <a href="#amnezia">AmneziaVPN</a>
         <a href="#freeturn">FreeTurn</a>
+        <a href="#fptn">FPTN</a>
       </nav>
       <div class="progress-card" aria-live="polite">
         <strong>Прогресс</strong>
@@ -536,12 +537,12 @@
       <section id="battery">
         <h2 class="important-heading">Автозапуск и энергосбережение. ВАЖНО!</h2>
         <div class="notice">
-          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для всех приложений из этой инструкции — Karing, AmneziaVPN и FreeTurn.
+          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для всех приложений из этой инструкции — Karing, AmneziaVPN, FreeTurn и FPTN.
         </div>
         <h3>Xiaomi / MIUI</h3>
         <ol class="steps">
           <li>
-            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (Karing, AmneziaVPN или FreeTurn).</p>
+            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (Karing, AmneziaVPN, FreeTurn или FPTN).</p>
           </li>
           <li>
             <p>Откройте пункт “Автозапуск” и включите его для приложения.</p>
@@ -556,7 +557,7 @@
             <p>Откройте “Настройки” → “Батарея” → “Оптимизация работы батареи”.</p>
           </li>
           <li>
-            <p>Найдите нужное приложение (Karing, AmneziaVPN или FreeTurn) в списке и выберите “Запретить”.</p>
+            <p>Найдите нужное приложение (Karing, AmneziaVPN, FreeTurn или FPTN) в списке и выберите “Запретить”.</p>
           </li>
           <li>
             <div>
@@ -675,6 +676,54 @@
                     <button class="copy-btn" data-copy="https://github.com/hackdiaz-dev/turn-proxy-android/releases">Копировать</button>
                   </div>
                   <span class="hint">Требуется Android 7.0+ (arm64-v8a или armeabi-v7a).</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>FPTN</h3>
+              <span class="badge">Резервный (v0.4.6)</span>
+            </div>
+            <div class="card-body">
+              <ul class="download-list">
+                <li>
+                  <strong>Android</strong>
+                  <a href="https://play.google.com/store/apps/details?id=org.fptn.vpn">Google Play</a> /
+                  <a href="https://storage.googleapis.com/fptn.org/APK/fptn-client.apk">APK</a>
+                  <div class="codebox">
+                    <code>https://play.google.com/store/apps/details?id=org.fptn.vpn</code>
+                    <button class="copy-btn" data-copy="https://play.google.com/store/apps/details?id=org.fptn.vpn">Копировать</button>
+                  </div>
+                  <div class="codebox">
+                    <code>https://storage.googleapis.com/fptn.org/APK/fptn-client.apk</code>
+                    <button class="copy-btn" data-copy="https://storage.googleapis.com/fptn.org/APK/fptn-client.apk">Копировать</button>
+                  </div>
+                </li>
+                <li>
+                  <strong>Windows (v0.4.6)</strong>
+                  <a href="https://github.com/fptn-project/fptn/releases/download/0.4.6/FptnClientInstaller-0.4.6-windows-x64_x86.zip">Скачать установщик</a>
+                  <div class="codebox">
+                    <code>https://github.com/fptn-project/fptn/releases/download/0.4.6/FptnClientInstaller-0.4.6-windows-x64_x86.zip</code>
+                    <button class="copy-btn" data-copy="https://github.com/fptn-project/fptn/releases/download/0.4.6/FptnClientInstaller-0.4.6-windows-x64_x86.zip">Копировать</button>
+                  </div>
+                </li>
+                <li>
+                  <strong>macOS Apple Silicon (v0.4.6)</strong>
+                  <a href="https://github.com/fptn-project/fptn/releases/download/0.4.6/fptn-client-0.4.6-apple-silicon.pkg">Скачать PKG</a>
+                  <div class="codebox">
+                    <code>https://github.com/fptn-project/fptn/releases/download/0.4.6/fptn-client-0.4.6-apple-silicon.pkg</code>
+                    <button class="copy-btn" data-copy="https://github.com/fptn-project/fptn/releases/download/0.4.6/fptn-client-0.4.6-apple-silicon.pkg">Копировать</button>
+                  </div>
+                </li>
+                <li>
+                  <strong>Linux / OpenWRT и все файлы релиза 0.4.6</strong>
+                  <a href="https://github.com/fptn-project/fptn/releases/tag/0.4.6">GitHub Release 0.4.6</a>
+                  <div class="codebox">
+                    <code>https://github.com/fptn-project/fptn/releases/tag/0.4.6</code>
+                    <button class="copy-btn" data-copy="https://github.com/fptn-project/fptn/releases/tag/0.4.6">Копировать</button>
+                  </div>
                 </li>
               </ul>
             </div>
@@ -908,6 +957,32 @@
             <div>
               <p>Вернитесь на вкладку «Главная» и нажмите «Нажмите для запуска», чтобы включить подключение.</p>
             </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="fptn">
+        <h2>FPTN</h2>
+        <ol class="steps">
+          <li>
+            <div>
+              <p>Установите клиент FPTN для вашей платформы (ссылки выше в разделе «Установка приложений», релиз <code>0.4.6</code> для Windows / macOS / Linux / OpenWRT или Google Play / APK для Android).</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p>Скопируйте токен FPTN:</p>
+              <div class="codebox">
+                <code>fptnb:HwkRYCwLbOeMtS2zBwejgXDw7TJWInuQs4HSLAvX9gGMmLHbHKNSftVhJ4DyUN6z3mnS9JmTpasvdFokhmZrvkEl/f/7uYnFFxfiFtq6awvid5xDEvMs/ngft0Znie6l0bJoSHDuW8qLxEXiSkRBvXTSy9QT6+t5/KGPFhlzmPXg/Z9/WH8hbg2M0CUdTMVgBAj2OicZ8ZS/fnv19Wd9V61h0peM2t+QFU97377/fnlSplSc1oZUcz8eLxUvaqXK/u+PPl5FJKPkVPDoXDwGG49hsjilXe2JxJjuWzZU2uwmPiz8P0ZwP4z4i+MW0sXlUjBG58YZxOQMO1XtxACTd2/vjSyOzB6Dfr7euli8IBdHigUuZX2wtprJQbuwI0jz3NPDBfDH9DwLeYuna1gy0JHNKyFaeIYV42CNgFsUydANHOFj2krQQ+GliMMvEToVu2UzbdbatJHQxCtky+lTe5B1E0xNVSUR5DGxmBqd6xdTuUA8YbiBE/1SUw/RBcNih8UgHiJ8dVQlRwGEsUE5xWGpAJPWF28wNR6sAO0L8H2EUV7eux4ROvo6dliKG3TStNYAZuQWCQBE9kxxLK3Vri6ZhP3bsDJoqmbLgbtJb+2Ajt7slDhUZ0+uprj4kn6i2WueyuHpfRcvl+JrXlJw+CsbVQCukOhGPKH7IgxuZSvUzxOPQgD7VuQpFRwKpsqM7NpcaDE6qCi1s1gwSif2z4Jim6f7pcPGMFOx5yVsGjSsqNnYwkXY/A1bou9JqpRmUQBrLUHRSkH2nIVU9MXBYnwJXQgEb2fUvDELSsFmA9qmjq5GoRkfg2J8u01rehFaKtFINuEuaMz0xOlazZpdPXybe9Ddb+XRPiFldrqk137F2oJnvHEeMQ6laQs6vkPnnut1EdKJyqbK5lYTwVSMsvgk3vxWR0dxcnEij4+fSLw7gaNch/YpUKp7A+tlD0kXeV58wsJNBCekoty0hHAgv82weGp0jEjWLGXRlOe/+OyVF6Xq7so1kf92dFGHYkfT7clO3neUTU+A8rleRPYVzgB7rnsDZtT+G9nX7TqmZ0DGdL0ld9XYsxvDnrnenNlq/yw3ZC5NlG8OMcPkEHQ5KVxeu5nLvvwLbmhB3r7i2UoSTtm0zVlVbg0j7NuB4w4I64Bbbi45LT11/NDxbDCBWQLbjGWvtE/rQPAGYg5dATo7zr41kTh42t2z29gsRTYiNyxVrDN3LmjpNkRxO3oOI6uFM507JxhgaW3xUgmchqBaAQKjOgAYEaF3CGtfHhHbAWuSltbHPB+vvonwd5ePNm4PPtds5FqBAOHd1H4RD0bPD7/++MucxzUjmz2uM4AZ1iv8/No//rlsG3l4XRaXP0b/e4ZbwWPn9lLLfbeY3bS6DVKpHA</code>
+                <button class="copy-btn" data-copy="fptnb:HwkRYCwLbOeMtS2zBwejgXDw7TJWInuQs4HSLAvX9gGMmLHbHKNSftVhJ4DyUN6z3mnS9JmTpasvdFokhmZrvkEl/f/7uYnFFxfiFtq6awvid5xDEvMs/ngft0Znie6l0bJoSHDuW8qLxEXiSkRBvXTSy9QT6+t5/KGPFhlzmPXg/Z9/WH8hbg2M0CUdTMVgBAj2OicZ8ZS/fnv19Wd9V61h0peM2t+QFU97377/fnlSplSc1oZUcz8eLxUvaqXK/u+PPl5FJKPkVPDoXDwGG49hsjilXe2JxJjuWzZU2uwmPiz8P0ZwP4z4i+MW0sXlUjBG58YZxOQMO1XtxACTd2/vjSyOzB6Dfr7euli8IBdHigUuZX2wtprJQbuwI0jz3NPDBfDH9DwLeYuna1gy0JHNKyFaeIYV42CNgFsUydANHOFj2krQQ+GliMMvEToVu2UzbdbatJHQxCtky+lTe5B1E0xNVSUR5DGxmBqd6xdTuUA8YbiBE/1SUw/RBcNih8UgHiJ8dVQlRwGEsUE5xWGpAJPWF28wNR6sAO0L8H2EUV7eux4ROvo6dliKG3TStNYAZuQWCQBE9kxxLK3Vri6ZhP3bsDJoqmbLgbtJb+2Ajt7slDhUZ0+uprj4kn6i2WueyuHpfRcvl+JrXlJw+CsbVQCukOhGPKH7IgxuZSvUzxOPQgD7VuQpFRwKpsqM7NpcaDE6qCi1s1gwSif2z4Jim6f7pcPGMFOx5yVsGjSsqNnYwkXY/A1bou9JqpRmUQBrLUHRSkH2nIVU9MXBYnwJXQgEb2fUvDELSsFmA9qmjq5GoRkfg2J8u01rehFaKtFINuEuaMz0xOlazZpdPXybe9Ddb+XRPiFldrqk137F2oJnvHEeMQ6laQs6vkPnnut1EdKJyqbK5lYTwVSMsvgk3vxWR0dxcnEij4+fSLw7gaNch/YpUKp7A+tlD0kXeV58wsJNBCekoty0hHAgv82weGp0jEjWLGXRlOe/+OyVF6Xq7so1kf92dFGHYkfT7clO3neUTU+A8rleRPYVzgB7rnsDZtT+G9nX7TqmZ0DGdL0ld9XYsxvDnrnenNlq/yw3ZC5NlG8OMcPkEHQ5KVxeu5nLvvwLbmhB3r7i2UoSTtm0zVlVbg0j7NuB4w4I64Bbbi45LT11/NDxbDCBWQLbjGWvtE/rQPAGYg5dATo7zr41kTh42t2z29gsRTYiNyxVrDN3LmjpNkRxO3oOI6uFM507JxhgaW3xUgmchqBaAQKjOgAYEaF3CGtfHhHbAWuSltbHPB+vvonwd5ePNm4PPtds5FqBAOHd1H4RD0bPD7/++MucxzUjmz2uM4AZ1iv8/No//rlsG3l4XRaXP0b/e4ZbwWPn9lLLfbeY3bS6DVKpHA">Копировать</button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <p>Откройте приложение FPTN, вставьте скопированный токен в поле добавления токена и сохраните его.</p>
+          </li>
+          <li>
+            <p>После добавления токена нажмите кнопку подключения в приложении.</p>
           </li>
         </ol>
       </section>
