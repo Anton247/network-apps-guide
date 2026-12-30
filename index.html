@@ -505,18 +505,15 @@
   <div class="shell">
     <aside class="sidebar">
       <h1>Настройка сетевых приложений</h1>
-      <p>HAPP, Karing, CSQTT и FPTN. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
+      <p>Karing и FreeTurn. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
       <nav class="nav" aria-label="Навигация">
         <a href="#battery">Автозапуск и энергосбережение</a>
         <a href="#apps">Установка приложений</a>
-        <a href="#happ">HAPP</a>
-        <a href="#happ-routing" class="subnav">Маршрутизация HAPP</a>
         <a href="#karing">Karing</a>
         <a href="#karing-first-launch" class="subnav">Первый запуск</a>
         <a href="#karing-important-settings" class="subnav">Настройка Karing</a>
         <a href="#karing-add-profile" class="subnav">Добавление профиля</a>
-        <a href="#csqtt">CSQTT</a>
-        <a href="#fptn">FPTN</a>
+        <a href="#freeturn">FreeTurn</a>
       </nav>
       <div class="progress-card" aria-live="polite">
         <strong>Прогресс</strong>
@@ -538,12 +535,12 @@
       <section id="battery">
         <h2 class="important-heading">Автозапуск и энергосбережение. ВАЖНО!</h2>
         <div class="notice">
-          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для всех приложений из этой инструкции — HAPP, Karing, CSQTT и FPTN.
+          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для обоих приложений из этой инструкции — Karing и FreeTurn.
         </div>
         <h3>Xiaomi / MIUI</h3>
         <ol class="steps">
           <li>
-            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (HAPP, Karing, CSQTT или FPTN).</p>
+            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (Karing или FreeTurn).</p>
           </li>
           <li>
             <p>Откройте пункт “Автозапуск” и включите его для приложения.</p>
@@ -558,7 +555,7 @@
             <p>Откройте “Настройки” → “Батарея” → “Оптимизация работы батареи”.</p>
           </li>
           <li>
-            <p>Найдите нужное приложение (HAPP, Karing, CSQTT или FPTN) в списке и выберите “Запретить”.</p>
+            <p>Найдите нужное приложение (Karing или FreeTurn) в списке и выберите “Запретить”.</p>
           </li>
           <li>
             <div>
@@ -578,43 +575,8 @@
         <div class="grid">
           <article class="card">
             <div class="card-header">
-              <h3>HAPP</h3>
-              <span class="badge">Вариант 1</span>
-            </div>
-            <div class="card-body">
-              <ul class="download-list">
-                <li>
-                  <strong>Android</strong>
-                  <a href="https://play.google.com/store/apps/details?id=com.happproxy">Google Play</a>
-                  <div class="codebox">
-                    <code>https://play.google.com/store/apps/details?id=com.happproxy</code>
-                    <button class="copy-btn" data-copy="https://play.google.com/store/apps/details?id=com.happproxy">Копировать</button>
-                  </div>
-                </li>
-                <li>
-                  <strong>iOS</strong>
-                  <a href="https://apps.apple.com/ru/app/happ/id1635156981">App Store</a>
-                  <div class="codebox">
-                    <code>https://apps.apple.com/ru/app/happ/id1635156981</code>
-                    <button class="copy-btn" data-copy="https://apps.apple.com/ru/app/happ/id1635156981">Копировать</button>
-                  </div>
-                </li>
-                <li>
-                  <strong>ПК (Windows / macOS / Linux)</strong>
-                  <a href="https://github.com/Happ-proxy/happ-desktop/releases">GitHub Releases</a>
-                  <div class="codebox">
-                    <code>https://github.com/Happ-proxy/happ-desktop/releases</code>
-                    <button class="copy-btn" data-copy="https://github.com/Happ-proxy/happ-desktop/releases">Копировать</button>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-header">
               <h3>Karing</h3>
-              <span class="badge">Вариант 2</span>
+              <span class="badge">Основной</span>
             </div>
             <div class="card-body">
               <ul class="download-list">
@@ -648,185 +610,32 @@
 
           <article class="card">
             <div class="card-header">
-              <h3>CSQTT</h3>
-              <span class="badge">Вариант 3</span>
+              <h3>FreeTurn</h3>
+              <span class="badge">Резервный (Android)</span>
             </div>
             <div class="card-body">
               <ul class="download-list">
                 <li>
-                  <strong>Android</strong>
-                  <a href="https://github.com/amurcanov/csqtt/releases/download/v2.1.5/CSQTT-arm64-v8a.apk">Скачать APK</a>
+                  <strong>Android (arm64-v8a, большинство смартфонов)</strong>
+                  <a href="https://github.com/hackdiaz-dev/turn-proxy-android/releases/download/v6.4.0/freeturn-6.4.0-arm64-v8a.apk">Скачать APK (v6.4.0)</a>
                   <div class="codebox">
-                    <code>https://github.com/amurcanov/csqtt/releases/download/v2.1.5/CSQTT-arm64-v8a.apk</code>
-                    <button class="copy-btn" data-copy="https://github.com/amurcanov/csqtt/releases/download/v2.1.5/CSQTT-arm64-v8a.apk">Копировать</button>
+                    <code>https://github.com/hackdiaz-dev/turn-proxy-android/releases/download/v6.4.0/freeturn-6.4.0-arm64-v8a.apk</code>
+                    <button class="copy-btn" data-copy="https://github.com/hackdiaz-dev/turn-proxy-android/releases/download/v6.4.0/freeturn-6.4.0-arm64-v8a.apk">Копировать</button>
                   </div>
                 </li>
                 <li>
-                  <strong>iOS</strong>
-                  <a href="https://github.com/anton48/vk-turn-proxy-ios">GitHub</a>
+                  <strong>Все версии и архитектуры</strong>
+                  <a href="https://github.com/hackdiaz-dev/turn-proxy-android/releases">GitHub Releases</a>
                   <div class="codebox">
-                    <code>https://github.com/anton48/vk-turn-proxy-ios</code>
-                    <button class="copy-btn" data-copy="https://github.com/anton48/vk-turn-proxy-ios">Копировать</button>
+                    <code>https://github.com/hackdiaz-dev/turn-proxy-android/releases</code>
+                    <button class="copy-btn" data-copy="https://github.com/hackdiaz-dev/turn-proxy-android/releases">Копировать</button>
                   </div>
-                  <span class="hint">iOS-версия не тестировалась, порядок установки не проверен.</span>
-                </li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-header">
-              <h3>FPTN</h3>
-              <span class="badge">Вариант 4</span>
-            </div>
-            <div class="card-body">
-              <ul class="download-list">
-                <li>
-                  <strong>Android</strong>
-                  <a href="https://play.google.com/store/apps/details?id=org.fptn.vpn">Google Play</a>
-                  <div class="codebox">
-                    <code>https://play.google.com/store/apps/details?id=org.fptn.vpn</code>
-                    <button class="copy-btn" data-copy="https://play.google.com/store/apps/details?id=org.fptn.vpn">Копировать</button>
-                  </div>
-                </li>
-                <li>
-                  <strong>APK</strong>
-                  <a href="https://storage.googleapis.com/fptn.org/APK/fptn-client.apk">Скачать APK</a>
-                  <div class="codebox">
-                    <code>https://storage.googleapis.com/fptn.org/APK/fptn-client.apk</code>
-                    <button class="copy-btn" data-copy="https://storage.googleapis.com/fptn.org/APK/fptn-client.apk">Копировать</button>
-                  </div>
+                  <span class="hint">Требуется Android 7.0+ (arm64-v8a или armeabi-v7a).</span>
                 </li>
               </ul>
             </div>
           </article>
         </div>
-      </section>
-
-      <section id="happ">
-        <h2>HAPP</h2>
-        <ol class="steps">
-          <li>
-            <div>
-              <p>На основном экране HAPP можно удалить все имеющиеся соединения, чтобы не запутаться. Для этого нажимайте на три точки возле карточки сервера и затем выбирайте “Удалить”.</p>
-              <figure class="shot">
-                <img src="assets/happ-main.png" alt="Основной экран HAPP со списком серверов и кнопками настроек и добавления" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-main.png</code></div>
-                <figcaption>Основной экран HAPP.</figcaption>
-              </figure>
-              <figure class="shot">
-                <img src="assets/happ-delete-menu.png" alt="Меню карточки сервера HAPP с пунктом Удалить" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-delete-menu.png</code></div>
-                <figcaption>Меню карточки сервера: здесь можно удалить старое соединение.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>Скопируйте одну из ссылок подписки:</p>
-              <div class="codebox">
-                <code>https://109.206.243.105:2096/dogs/sub/c8iiedpyw9b92hvu</code>
-                <button class="copy-btn" data-copy="https://109.206.243.105:2096/dogs/sub/c8iiedpyw9b92hvu">Копировать</button>
-              </div>
-              <div class="codebox">
-                <code>https://38.180.84.205:2096/sub/tjvv8yd41iz3uhx1</code>
-                <button class="copy-btn" data-copy="https://38.180.84.205:2096/sub/tjvv8yd41iz3uhx1">Копировать</button>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>В правом верхнем углу нажмите плюс и выберите “Вставить из буфера обмена”.</p>
-              <figure class="shot">
-                <img src="assets/happ-import-clipboard.png" alt="Меню добавления подписки HAPP с пунктом Вставить из буфера обмена" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-import-clipboard.png</code></div>
-                <figcaption>Меню добавления подписки.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>После этого появится карточка с сервером 109.206.243.105. Там будет три способа подключения. Сейчас работают XHTTP и TCP: первый и последний.</p>
-              <figure class="shot">
-                <img src="assets/happ-server-connected.png" alt="Карточка сервера HAPP с вариантами XHTTP, Hysteria и TCP" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-server-connected.png</code></div>
-                <figcaption>Карточка сервера с вариантами подключения.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <p>Можно нажать на TCP, а затем на круглую кнопку подключения сверху приложения.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section id="happ-routing">
-        <h2 class="important-heading">Маршрутизация HAPP. ВАЖНО!</h2>
-        <ol class="steps">
-          <li>
-            <div>
-              <p>Нажмите на шестеренку в левом верхнем углу и выберите “Маршрутизация”.</p>
-              <figure class="shot">
-                <img src="assets/happ-settings-routing.png" alt="Экран настроек HAPP с пунктом Маршрутизация" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-settings-routing.png</code></div>
-                <figcaption>Настройки HAPP, пункт “Маршрутизация”.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>Нажмите на три точки в правом верхнем углу и выберите “Создать новый профиль”.</p>
-              <figure class="shot">
-                <img src="assets/happ-routing-new-profile.png" alt="Меню маршрутизации HAPP с пунктом Создать новый профиль" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-routing-new-profile.png</code></div>
-                <figcaption>Создание нового профиля маршрутизации.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>Нажмите на иконку обновления у “Гео-сайтов” и “Гео-айпи”, затем выберите “Редактировать правила”.</p>
-              <figure class="shot">
-                <img src="assets/happ-routing-geo-files.png" alt="Экран правил маршрутизации HAPP с Гео-сайтами и Гео-айпи" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-routing-geo-files.png</code></div>
-                <figcaption>Гео-сайты, гео-айпи и редактирование правил.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>Выберите режим “Напрямую”.</p>
-              <figure class="shot">
-                <img src="assets/happ-routing-direct.png" alt="Экран Напрямую в правилах маршрутизации HAPP" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-routing-direct.png</code></div>
-                <figcaption>Раздел “Напрямую”.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>Нажмите “Показать тэги в гео-сайтах”.</p>
-              <figure class="shot">
-                <img src="assets/happ-routing-tags.png" alt="Кнопки Показать теги в гео-сайтах и гео-айпи" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-routing-tags.png</code></div>
-                <figcaption>Переход к тегам гео-сайтов и гео-айпи.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <div>
-              <p>В поле поиска введите “ru” и выберите все пункты, где встречается ru, например bank-ru.</p>
-              <figure class="shot">
-                <img src="assets/happ-geosite-ru.png" alt="Поиск ru в гео-сайтах HAPP" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/happ-geosite-ru.png</code></div>
-                <figcaption>Поиск тегов по запросу “ru”.</figcaption>
-              </figure>
-            </div>
-          </li>
-          <li>
-            <p>Вернитесь назад и сделайте то же самое для “Показать тэги в гео-айпи”. Там будет только один пункт с “ru”.</p>
-          </li>
-        </ol>
       </section>
 
       <section id="karing">
@@ -977,84 +786,37 @@
         </ol>
       </section>
 
-      <section id="csqtt">
-        <h2>CSQTT</h2>
+      <section id="freeturn">
+        <h2>FreeTurn</h2>
         <div class="notice">
-          Если при установке приложение запросит разрешение на отправку уведомлений — разрешите его.
+          FreeTurn (Android 7.0+) работает через встроенный VPN (WireGuard / AmneziaWG) поверх TURN. Если при установке или первом запуске приложение запросит разрешение на отправку уведомлений или создание VPN-подключения — разрешите его.
         </div>
         <ol class="steps">
           <li>
             <div>
-              <p>На главном экране в правом верхнем углу нажмите на значок “три точки”.</p>
-              <figure class="shot">
-                <img src="assets/csqtt-main.png" alt="Главный экран CSQTT со значком трёх точек" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/csqtt-main.png</code></div>
-                <figcaption>Главный экран CSQTT.</figcaption>
-              </figure>
+              <p>Получите ссылку подключения вида <code>freeturn://...</code> или QR-код и скопируйте ссылку (либо сразу откройте её на телефоне).</p>
+              <p class="hint">Ссылка или QR-код создаются владельцем сервера в разделе «Поделиться» → «Соединение».</p>
             </div>
           </li>
           <li>
             <div>
-              <p>В открывшемся окне “Настройки” выберите роль “Участник” и закройте окно.</p>
-              <figure class="shot">
-                <img src="assets/csqtt-settings.png" alt="Окно настроек CSQTT с выбором роли Участник" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/csqtt-settings.png</code></div>
-                <figcaption>Окно “Настройки”.</figcaption>
-              </figure>
+              <p>Откройте FreeTurn, перейдите на вкладку «Добавить» (значок <strong>+</strong> / «Соединение») и нажмите «Вставить» (или выберите «QR-код», если передаёте доступ через QR).</p>
             </div>
           </li>
           <li>
             <div>
-              <p>Откройте вкладку “Туннель”, скопируйте ссылку и вставьте её в поле “Ссылка csqtt”.</p>
-              <div class="codebox">
-                <code>csqtt://connect?v=2&amp;host=179.43.174.253&amp;peer=46000&amp;password=VrgHpzNNWUV6R2Nn&amp;hashes=WgM9zVI5sjCt2pkgV8TUGKC9qJZgPxf62oF6WrTraL4+7fSSkK5xQ0gQ3k_sUA129-eXzX_PK76JyGIRS3dH4kg</code>
-                <button class="copy-btn" data-copy="csqtt://connect?v=2&amp;host=179.43.174.253&amp;peer=46000&amp;password=VrgHpzNNWUV6R2Nn&amp;hashes=WgM9zVI5sjCt2pkgV8TUGKC9qJZgPxf62oF6WrTraL4+7fSSkK5xQ0gQ3k_sUA129-eXzX_PK76JyGIRS3dH4kg">Копировать</button>
-              </div>
-              <figure class="shot">
-                <img src="assets/csqtt-tunnel.png" alt="Вкладка Туннель CSQTT с полем Ссылка csqtt" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/csqtt-tunnel.png</code></div>
-                <figcaption>Вкладка “Туннель”.</figcaption>
-              </figure>
+              <p>В окне «Импорт подключения» проверьте параметры. Если ссылка на звонок не вложена в доступ, укажите её в поле «Ссылка на звонок». Затем нажмите «Импортировать».</p>
             </div>
           </li>
           <li>
             <div>
-              <p>Вернитесь на экран “Подкл.” (первый пункт нижнего меню) и нажмите на букву “C” над надписью “Отключено”.</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section id="fptn">
-        <h2>FPTN</h2>
-        <ol class="steps">
-          <li>
-            <div>
-              <p>Установите приложение FPTN из Google Play или скачайте APK-файл.</p>
-              <div class="codebox">
-                <code>https://play.google.com/store/apps/details?id=org.fptn.vpn</code>
-                <button class="copy-btn" data-copy="https://play.google.com/store/apps/details?id=org.fptn.vpn">Копировать</button>
-              </div>
-              <div class="codebox">
-                <code>https://storage.googleapis.com/fptn.org/APK/fptn-client.apk</code>
-                <button class="copy-btn" data-copy="https://storage.googleapis.com/fptn.org/APK/fptn-client.apk">Копировать</button>
-              </div>
+              <p>Для корректной работы российских сервисов откройте «Раздельное туннелирование», выберите режим «Все, кроме выбранных» и отметьте российские приложения (банки, Госуслуги и т. д.).</p>
             </div>
           </li>
           <li>
             <div>
-              <p>Скопируйте токен FPTN:</p>
-              <div class="codebox">
-                <code>fptnb:HwkRYCwLbOeMtS2zBwejgXDw7TJWInuQs4HSLAvX9gGMmLHbHKNSftVhJ4DyUN6z3mnS9JmTpasvdFokhmZrvkEl/f/7uYnFFxfiFtq6awvid5xDEvMs/ngft0Znie6l0bJoSHDuW8qLxEXiSkRBvXTSy9QT6+t5/KGPFhlzmPXg/Z9/WH8hbg2M0CUdTMVgBAj2OicZ8ZS/fnv19Wd9V61h0peM2t+QFU97377/fnlSplSc1oZUcz8eLxUvaqXK/u+PPl5FJKPkVPDoXDwGG49hsjilXe2JxJjuWzZU2uwmPiz8P0ZwP4z4i+MW0sXlUjBG58YZxOQMO1XtxACTd2/vjSyOzB6Dfr7euli8IBdHigUuZX2wtprJQbuwI0jz3NPDBfDH9DwLeYuna1gy0JHNKyFaeIYV42CNgFsUydANHOFj2krQQ+GliMMvEToVu2UzbdbatJHQxCtky+lTe5B1E0xNVSUR5DGxmBqd6xdTuUA8YbiBE/1SUw/RBcNih8UgHiJ8dVQlRwGEsUE5xWGpAJPWF28wNR6sAO0L8H2EUV7eux4ROvo6dliKG3TStNYAZuQWCQBE9kxxLK3Vri6ZhP3bsDJoqmbLgbtJb+2Ajt7slDhUZ0+uprj4kn6i2WueyuHpfRcvl+JrXlJw+CsbVQCukOhGPKH7IgxuZSvUzxOPQgD7VuQpFRwKpsqM7NpcaDE6qCi1s1gwSif2z4Jim6f7pcPGMFOx5yVsGjSsqNnYwkXY/A1bou9JqpRmUQBrLUHRSkH2nIVU9MXBYnwJXQgEb2fUvDELSsFmA9qmjq5GoRkfg2J8u01rehFaKtFINuEuaMz0xOlazZpdPXybe9Ddb+XRPiFldrqk137F2oJnvHEeMQ6laQs6vkPnnut1EdKJyqbK5lYTwVSMsvgk3vxWR0dxcnEij4+fSLw7gaNch/YpUKp7A+tlD0kXeV58wsJNBCekoty0hHAgv82weGp0jEjWLGXRlOe/+OyVF6Xq7so1kf92dFGHYkfT7clO3neUTU+A8rleRPYVzgB7rnsDZtT+G9nX7TqmZ0DGdL0ld9XYsxvDnrnenNlq/yw3ZC5NlG8OMcPkEHQ5KVxeu5nLvvwLbmhB3r7i2UoSTtm0zVlVbg0j7NuB4w4I64Bbbi45LT11/NDxbDCBWQLbjGWvtE/rQPAGYg5dATo7zr41kTh42t2z29gsRTYiNyxVrDN3LmjpNkRxO3oOI6uFM507JxhgaW3xUgmchqBaAQKjOgAYEaF3CGtfHhHbAWuSltbHPB+vvonwd5ePNm4PPtds5FqBAOHd1H4RD0bPD7/++MucxzUjmz2uM4AZ1iv8/No//rlsG3l4XRaXP0b/e4ZbwWPn9lLLfbeY3bS6DVKpHA</code>
-                <button class="copy-btn" data-copy="fptnb:HwkRYCwLbOeMtS2zBwejgXDw7TJWInuQs4HSLAvX9gGMmLHbHKNSftVhJ4DyUN6z3mnS9JmTpasvdFokhmZrvkEl/f/7uYnFFxfiFtq6awvid5xDEvMs/ngft0Znie6l0bJoSHDuW8qLxEXiSkRBvXTSy9QT6+t5/KGPFhlzmPXg/Z9/WH8hbg2M0CUdTMVgBAj2OicZ8ZS/fnv19Wd9V61h0peM2t+QFU97377/fnlSplSc1oZUcz8eLxUvaqXK/u+PPl5FJKPkVPDoXDwGG49hsjilXe2JxJjuWzZU2uwmPiz8P0ZwP4z4i+MW0sXlUjBG58YZxOQMO1XtxACTd2/vjSyOzB6Dfr7euli8IBdHigUuZX2wtprJQbuwI0jz3NPDBfDH9DwLeYuna1gy0JHNKyFaeIYV42CNgFsUydANHOFj2krQQ+GliMMvEToVu2UzbdbatJHQxCtky+lTe5B1E0xNVSUR5DGxmBqd6xdTuUA8YbiBE/1SUw/RBcNih8UgHiJ8dVQlRwGEsUE5xWGpAJPWF28wNR6sAO0L8H2EUV7eux4ROvo6dliKG3TStNYAZuQWCQBE9kxxLK3Vri6ZhP3bsDJoqmbLgbtJb+2Ajt7slDhUZ0+uprj4kn6i2WueyuHpfRcvl+JrXlJw+CsbVQCukOhGPKH7IgxuZSvUzxOPQgD7VuQpFRwKpsqM7NpcaDE6qCi1s1gwSif2z4Jim6f7pcPGMFOx5yVsGjSsqNnYwkXY/A1bou9JqpRmUQBrLUHRSkH2nIVU9MXBYnwJXQgEb2fUvDELSsFmA9qmjq5GoRkfg2J8u01rehFaKtFINuEuaMz0xOlazZpdPXybe9Ddb+XRPiFldrqk137F2oJnvHEeMQ6laQs6vkPnnut1EdKJyqbK5lYTwVSMsvgk3vxWR0dxcnEij4+fSLw7gaNch/YpUKp7A+tlD0kXeV58wsJNBCekoty0hHAgv82weGp0jEjWLGXRlOe/+OyVF6Xq7so1kf92dFGHYkfT7clO3neUTU+A8rleRPYVzgB7rnsDZtT+G9nX7TqmZ0DGdL0ld9XYsxvDnrnenNlq/yw3ZC5NlG8OMcPkEHQ5KVxeu5nLvvwLbmhB3r7i2UoSTtm0zVlVbg0j7NuB4w4I64Bbbi45LT11/NDxbDCBWQLbjGWvtE/rQPAGYg5dATo7zr41kTh42t2z29gsRTYiNyxVrDN3LmjpNkRxO3oOI6uFM507JxhgaW3xUgmchqBaAQKjOgAYEaF3CGtfHhHbAWuSltbHPB+vvonwd5ePNm4PPtds5FqBAOHd1H4RD0bPD7/++MucxzUjmz2uM4AZ1iv8/No//rlsG3l4XRaXP0b/e4ZbwWPn9lLLfbeY3bS6DVKpHA">Копировать</button>
-              </div>
+              <p>Вернитесь на вкладку «Главная» и нажмите «Нажмите для запуска», чтобы включить подключение.</p>
             </div>
-          </li>
-          <li>
-            <p>Откройте приложение FPTN, вставьте скопированный токен в поле добавления токена и сохраните его.</p>
-          </li>
-          <li>
-            <p>После добавления токена нажмите кнопку подключения в приложении.</p>
           </li>
         </ol>
       </section>
@@ -1069,8 +831,8 @@
     const stepItems = document.querySelectorAll(".steps li");
     const progressFill = document.getElementById("progressFill");
     const progressText = document.getElementById("progressText");
-    const storageKey = "network-guide-completed-steps";
-    const collapsedShotsKey = "network-guide-collapsed-shots-v3";
+    const storageKey = "network-guide-completed-steps-v2";
+    const collapsedShotsKey = "network-guide-collapsed-shots-v4";
     const completedSteps = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]"));
     const savedCollapsedShots = localStorage.getItem(collapsedShotsKey);
     const collapsedShots = new Set(
@@ -1085,7 +847,9 @@
 
     function updateProgress() {
       const total = stepItems.length;
-      const done = completedSteps.size;
+      const done = Array.from(stepItems, (_, index) => `step-${index + 1}`).filter((id) =>
+        completedSteps.has(id)
+      ).length;
       const percent = total ? Math.round((done / total) * 100) : 0;
 
       if (progressFill) {
