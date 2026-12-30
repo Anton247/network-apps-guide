@@ -505,17 +505,18 @@
   <div class="shell">
     <aside class="sidebar">
       <h1>Настройка сетевых приложений</h1>
-      <p>Karing, AmneziaVPN, FreeTurn и FPTN. Все важные строки и ссылки можно скопировать одной кнопкой.</p>
+      <p>Пошаговая инструкция: Karing, AmneziaVPN, FreeTurn и FPTN. Все ссылки и ключи копируются одной кнопкой.</p>
       <nav class="nav" aria-label="Навигация">
-        <a href="#battery">Автозапуск и энергосбережение</a>
-        <a href="#apps">Установка приложений</a>
-        <a href="#karing">Karing</a>
+        <a href="#start">С чего начать</a>
+        <a href="#apps">1. Установка приложений</a>
+        <a href="#battery">2. Автозапуск и батарея</a>
+        <a href="#karing">3. Karing (основной)</a>
         <a href="#karing-first-launch" class="subnav">Первый запуск</a>
         <a href="#karing-important-settings" class="subnav">Настройка Karing</a>
         <a href="#karing-add-profile" class="subnav">Добавление профиля</a>
-        <a href="#amnezia">AmneziaVPN</a>
-        <a href="#freeturn">FreeTurn</a>
-        <a href="#fptn">FPTN</a>
+        <a href="#amnezia">4. AmneziaVPN (резерв)</a>
+        <a href="#freeturn">5. FreeTurn (резерв, Android)</a>
+        <a href="#fptn">6. FPTN (резерв)</a>
       </nav>
       <div class="progress-card" aria-live="polite">
         <strong>Прогресс</strong>
@@ -534,46 +535,22 @@
         Материал опубликован исключительно в образовательных целях и описывает общие принципы настройки клиентских сетевых приложений. Приведенные сведения не предназначены для обхода ограничений доступа, получения доступа к запрещенным материалам или нарушения законодательства какой-либо страны. Пользователь самостоятельно несет ответственность за соблюдение применимых законов и правил сервисов.
       </div>
 
-      <section id="battery">
-        <h2 class="important-heading">Автозапуск и энергосбережение. ВАЖНО!</h2>
+      <section id="start">
+        <h2>С чего начать</h2>
         <div class="notice">
-          Чтобы VPN-приложение не отключалось само по себе в фоне, для него нужно отключить оптимизацию батареи и разрешить автозапуск. Иначе система Android (особенно с оболочками вроде MIUI, EMUI, One UI) может принудительно завершать фоновое соединение. Это общий пункт для всех приложений из этой инструкции — Karing, AmneziaVPN, FreeTurn и FPTN.
+          <p style="margin-top:0">Идите по разделам сверху вниз — каждый выполненный шаг можно отмечать кнопкой «Готово».</p>
+          <ul style="margin:8px 0 8px 20px;padding:0">
+            <li><strong>Karing</strong> — основное приложение на каждый день. Настройте его первым (внутри сразу две подписки).</li>
+            <li><strong>AmneziaVPN</strong> — первый резервный вариант, если Karing временно не работает.</li>
+            <li><strong>FreeTurn</strong> — резервный вариант для Android (работает через звонки VK / TURN, нужен аккаунт VK).</li>
+            <li><strong>FPTN</strong> — дополнительный резервный способ. Для работы с ним нужен доступ к Telegram (а для Telegram — уже работающий VPN), поэтому настраивайте FPTN в последнюю очередь.</li>
+          </ul>
+          <p style="margin-bottom:0"><strong>Важно:</strong> не включайте два VPN-приложения одновременно — перед запуском резервного сначала отключите текущее.</p>
         </div>
-        <h3>Xiaomi / MIUI</h3>
-        <ol class="steps">
-          <li>
-            <p>Откройте “Настройки” → “Приложения” → “Управление приложениями” и найдите нужное приложение (Karing, AmneziaVPN, FreeTurn или FPTN).</p>
-          </li>
-          <li>
-            <p>Откройте пункт “Автозапуск” и включите его для приложения.</p>
-          </li>
-          <li>
-            <p>Откройте пункт “Экономия заряда батареи” и выберите “Без ограничений”.</p>
-          </li>
-        </ol>
-        <h3>Honor / MagicOS</h3>
-        <ol class="steps">
-          <li>
-            <p>Откройте “Настройки” → “Батарея” → “Оптимизация работы батареи”.</p>
-          </li>
-          <li>
-            <p>Найдите нужное приложение (Karing, AmneziaVPN, FreeTurn или FPTN) в списке и выберите “Запретить”.</p>
-          </li>
-          <li>
-            <div>
-              <p>Затем в разделе “Использование батареи” откройте приложение, нажмите “Настройки запуска”, отключите “Автоматическое управление” и вручную включите “Автозапуск”, “Косвенный запуск” и “Работа в фоновом режиме”.</p>
-              <figure class="shot">
-                <img src="assets/honor-launch-settings.png" alt="Окно Настройки запуска в Honor с включёнными автозапуском, косвенным запуском и работой в фоне" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/honor-launch-settings.png</code></div>
-                <figcaption>Настройки запуска в Honor / MagicOS.</figcaption>
-              </figure>
-            </div>
-          </li>
-        </ol>
       </section>
 
       <section id="apps">
-        <h2>Установка приложений</h2>
+        <h2>1. Установка приложений</h2>
         <div class="grid">
           <article class="card">
             <div class="card-header">
@@ -731,8 +708,46 @@
         </div>
       </section>
 
+      <section id="battery">
+        <h2 class="important-heading">2. Автозапуск и энергосбережение (Android). ВАЖНО!</h2>
+        <div class="notice">
+          После установки приложений на Android отключите для них оптимизацию батареи и разрешите автозапуск — иначе система (особенно MIUI, MagicOS, EMUI, One UI) будет сама разрывать VPN-соединение в фоне. Если у вас iPhone или ПК, этот раздел можно пропустить.
+        </div>
+        <h3>Xiaomi / MIUI</h3>
+        <ol class="steps">
+          <li>
+            <p>Откройте «Настройки» → «Приложения» → «Управление приложениями» и найдите установленное приложение (Karing, AmneziaVPN, FreeTurn или FPTN).</p>
+          </li>
+          <li>
+            <p>Откройте пункт «Автозапуск» и включите его для приложения.</p>
+          </li>
+          <li>
+            <p>Откройте пункт «Экономия заряда батареи» и выберите «Без ограничений».</p>
+          </li>
+        </ol>
+        <h3>Honor / MagicOS</h3>
+        <ol class="steps">
+          <li>
+            <p>Откройте «Настройки» → «Батарея» → «Оптимизация работы батареи».</p>
+          </li>
+          <li>
+            <p>Найдите установленное приложение (Karing, AmneziaVPN, FreeTurn или FPTN) в списке и выберите «Запретить».</p>
+          </li>
+          <li>
+            <div>
+              <p>Затем в разделе «Использование батареи» откройте приложение, нажмите «Настройки запуска», отключите «Автоматическое управление» и вручную включите «Автозапуск», «Косвенный запуск» и «Работа в фоновом режиме».</p>
+              <figure class="shot">
+                <img src="assets/honor-launch-settings.png" alt="Окно Настройки запуска в Honor с включёнными автозапуском, косвенным запуском и работой в фоне" data-optional-image>
+                <div class="image-placeholder">Здесь будет скриншот: <code>assets/honor-launch-settings.png</code></div>
+                <figcaption>Настройки запуска в Honor / MagicOS.</figcaption>
+              </figure>
+            </div>
+          </li>
+        </ol>
+      </section>
+
       <section id="karing">
-        <h2>Karing</h2>
+        <h2>3. Karing (основной)</h2>
         <h3 id="karing-first-launch">Первый запуск</h3>
         <ol class="steps">
           <li>
@@ -786,14 +801,7 @@
             </div>
           </li>
           <li>
-            <div>
-              <p>Страницу “Шаблоны для личных правил” можно пропустить.</p>
-              <figure class="shot">
-                <img src="assets/karing-personal-rules.png" alt="Экран шаблонов для личных правил в Karing" data-optional-image>
-                <div class="image-placeholder">Здесь будет скриншот: <code>assets/karing-personal-rules.png</code></div>
-                <figcaption>Шаблоны для личных правил.</figcaption>
-              </figure>
-            </div>
+            <p>Страницу «Шаблоны для личных правил» можно пропустить.</p>
           </li>
           <li>
             <div>
@@ -884,7 +892,10 @@
       </section>
 
       <section id="amnezia">
-        <h2>AmneziaVPN</h2>
+        <h2>4. AmneziaVPN (резервный)</h2>
+        <div class="notice">
+          Используйте AmneziaVPN как запасной вариант, если Karing временно не подключается. Перед подключением в AmneziaVPN отключите Karing.
+        </div>
         <ol class="steps">
           <li>
             <div>
@@ -919,9 +930,9 @@
       </section>
 
       <section id="freeturn">
-        <h2>FreeTurn</h2>
+        <h2>5. FreeTurn (резервный, Android)</h2>
         <div class="notice">
-          FreeTurn (Android 7.0+) работает через встроенный VPN (WireGuard / AmneziaWG) поверх TURN. Если при установке или первом запуске приложение запросит разрешение на отправку уведомлений или создание VPN-подключения — разрешите его.
+          FreeTurn (Android 7.0+) — резервный вариант, работающий через звонки VK (TURN). Для работы потребуется аккаунт VK и ссылка на активный звонок VK. Если при запуске приложение запросит разрешение на уведомления или создание VPN-подключения — разрешите его. Перед подключением отключите другие VPN.
         </div>
         <ol class="steps">
           <li>
@@ -935,17 +946,17 @@
           </li>
           <li>
             <div>
-              <p>Откройте FreeTurn, перейдите на вкладку «Добавить» (значок <strong>+</strong> / «Соединение») и нажмите «Вставить» (или выберите «QR-код», если передаёте доступ через QR).</p>
+              <p>Откройте FreeTurn, перейдите на вкладку «Добавить» (значок <strong>+</strong> / «Соединение») и нажмите «Вставить».</p>
             </div>
           </li>
           <li>
             <div>
-              <p>В окне «Импорт подключения» укажите ссылку на активный звонок VK или VK WorkSpace с гостевым доступом в поле «Ссылка на звонок» (без неё кнопка «Импортировать» будет неактивна), затем нажмите «Импортировать».</p>
+              <p>В окне «Импорт подключения» вставьте в поле «Ссылка на звонок» ссылку на активный звонок VK (или VK WorkSpace) с гостевым доступом — без неё кнопка «Импортировать» будет неактивна. Затем нажмите «Импортировать».</p>
             </div>
           </li>
           <li>
             <div>
-              <p>Войдите в аккаунт VK: на главном экране нажмите на баннер «Войдите в аккаунт VK» (или откройте настройки → «Аккаунт VK» → «Войти через VK») и завершите вход. Это необходимо для получения реквизитов звонка (Relay); сессия хранится локально на устройстве.</p>
+              <p>Войдите в аккаунт VK: на главном экране нажмите на баннер «Войдите в аккаунт VK» (или откройте настройки → «Аккаунт VK» → «Войти через VK») и завершите вход. Это нужно для получения реквизитов звонка (Relay); данные сессии хранятся только на вашем телефоне.</p>
             </div>
           </li>
           <li>
@@ -962,11 +973,19 @@
       </section>
 
       <section id="fptn">
-        <h2>FPTN</h2>
+        <h2>6. FPTN (резервный)</h2>
+        <div class="notice">
+          <strong>Важно:</strong> FPTN остаётся резервным способом. Для работы с ним (получения и обновления токена) требуется доступ к Telegram, а для доступа к Telegram нужен уже работающий VPN (например, Karing или AmneziaVPN). Поэтому сначала настройте основной VPN, а FPTN держите как запасной вариант.
+        </div>
         <ol class="steps">
           <li>
             <div>
-              <p>Установите клиент FPTN для вашей платформы (ссылки выше в разделе «Установка приложений», релиз <code>0.4.6</code> для Windows / macOS / Linux / OpenWRT или Google Play / APK для Android).</p>
+              <p>Убедитесь, что у вас есть доступ к Telegram (при необходимости включите Karing или AmneziaVPN) — он понадобится, если токен FPTN потребуется обновить.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p>Установите клиент FPTN для вашей платформы из раздела <a href="#apps">«1. Установка приложений»</a> (Android — Google Play или APK; Windows / macOS / Linux / OpenWRT — релиз <code>0.4.6</code>).</p>
             </div>
           </li>
           <li>
@@ -982,7 +1001,7 @@
             <p>Откройте приложение FPTN, вставьте скопированный токен в поле добавления токена и сохраните его.</p>
           </li>
           <li>
-            <p>После добавления токена нажмите кнопку подключения в приложении.</p>
+            <p>Перед проверкой отключите другой VPN (Karing, AmneziaVPN или FreeTurn), затем нажмите кнопку подключения в FPTN.</p>
           </li>
         </ol>
       </section>
@@ -997,7 +1016,7 @@
     const stepItems = document.querySelectorAll(".steps li");
     const progressFill = document.getElementById("progressFill");
     const progressText = document.getElementById("progressText");
-    const storageKey = "network-guide-completed-steps-v2";
+    const storageKey = "network-guide-completed-steps-v3";
     const collapsedShotsKey = "network-guide-collapsed-shots-v4";
     const completedSteps = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]"));
     const savedCollapsedShots = localStorage.getItem(collapsedShotsKey);
